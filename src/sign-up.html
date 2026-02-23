@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../dist/output.css">
+    <link rel="stylesheet" href="../css/all.min.css">
+    <link rel = "stylesheet" href = "input.css">
+</head>
+<body class="font-sans">
+    <div class="flex justify-center items-center min-h-screen w-full bg-linear-to-tr from-blue-400 via-purple-400 to-pink-400">
+        <div class="bg-white w-[50vh] h-fit mx-auto px-5 py-7 rounded-lg">
+            <h1 class="text-center font-bold text-2xl">Login</h1>
+            <form action="" method="" class="m-3">
+                <div class="px-3">
+                    <span class="text-xs">Username</span>
+                    <div class="border-b border-gray-200 py-2 hover:translate-y-1.25 hover:cursor-pointer">
+                        <i class="fa-solid fa-user text-sm text-gray-300 pr-5 pl-2"></i>
+                        <input class="text-sm text-gray-300" type="text" name="username" placeholder="Type your username">
+                    </div>
+                </div>
+                <div class="mt-1 px-3">
+                    <span class="text-xs">Password</span>
+                    <div class="border-b border-gray-200 py-2 hover:translate-y-1.25 hover:cursor-pointer">
+                        <i class="fa-solid fa-lock text-sm text-gray-300 pr-5 pl-2"></i>
+                        <input class="text-sm text-gray-300" type="text" name="username" placeholder="Type your password">
+                    </div>
+                </div>
+                <span class="flex justify-end text-xs mt-1 hover:translate-y-0.5 hover:cursor-pointer">Forget password?</span>
+                <input type="submit" value="Login" class="flex py-2 mt-7 mx-auto uppercase text-xs text-white font-semibold w-[95%] bg-gradient-to-tr from-blue-400 via-purple-400 to-pink-400 rounded-full hover:translate-y-1.25 hover:cursor-pointer">
+            </form>
+
+            <span class="flex text-xs justify-center mt-9">Or Sign Up Using</span>
+            <div class="flex justify-center gap-2 mt-5 mb-24">
+                <i class="fa-brands fa-facebook text-2xl text-blue-600 hover:cursor-pointer"></i>
+                <i class="fa-brands fa-twitter text-2xl text-blue-500 hover:cursor-pointer"></i>
+                <i class="fa-brands fa-google text-2xl bg-linear-to-tr from-red-500 via-yellow-400 to-blue-400 bg-clip-text text-transparent hover:cursor-pointer"></i>
+            </div>
+
+            <span class="flex text-xs justify-center mb-2">Or Sign Up Using</span>
+            <span class="flex text-xs font-semibold justify-center uppercase hover:translate-y-0.5 hover:cursor-pointer">sign up</span>
+        </div>
+    </div>
+</body>
+</html>
